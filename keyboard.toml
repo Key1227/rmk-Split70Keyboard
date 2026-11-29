@@ -58,18 +58,23 @@ map = """
 (4,1,L,@1.25u) (4,2,L,@1.25u) (4,3,L,@1.25u) (4,4,L) (4,5,L,@2.25u) (4,6,L)    (4,7,R) (4,8,R,@2.75u)     (4,9,R,@1.25u) (4,10,R) (4,11,R) (4,12,R)
 """
 
-# [keymap]
-# layers = 4
+[keymap]
+layers = 4
 
-# [[keymap.layer]] # layer 0
-# keys = """
+[[keymap.layer]] # layer 0
+keys = """
+esc  grv  1    2    3    4    5    6      7    8    9    0    -    =    bspc
+tab       q    w    f    p    b    home   end  j    l    u    y    ;    \    mute
+caps      a    r    s    t    g    [      ]    m    n    e    i    o    '
+lsft      z    x    c    d    v    no     no   k    h    ,    .    /    up
+lctl   lwin    lalt     spc        bspc   del  ent           ralt  left down right
+"""
 
-# """
-
-# [[keymap.layer]] # layer 1
-# keys = """
-# _  TT(1)  TG(2)
-# _  _      _
-# _  _      _
-# _  _      _
-# """
+[[keymap.layer]] # layer 1
+keys = """
+_    _    F1   F2   F3   F4   F5   F6     F7   F8   F9   F10  F11  F12  _
+_         _    _    _    _    _    _      _    _    _    _    _    _    _    _
+_         _    _    _    _    _    _      _    _    _    _    _    _    _ 
+_         _    _    _    _    _    _      _    _    _    _    _    _    _ 
+_       _      _        _          _      _    _             _     _    _    _
+"""
