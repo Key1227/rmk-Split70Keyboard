@@ -39,6 +39,7 @@ pin_b = "PD1"
 [[split.peripheral]]
 rows = 5
 cols = 7
+row_offset = 0
 col_offset = 7
 serial = [{ instance = "USART1", tx_pin = "PB6", rx_pin = "PB7" }]
 
