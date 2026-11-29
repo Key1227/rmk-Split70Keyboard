@@ -11,7 +11,7 @@ vial_enabled = true
 unlock_keys = [[4, 0], [0, 13]]
 
 [rmk]
-num_split_peripherals = 1
+split_peripherals_num = 1
 
 [split]
 connection = "serial"
