@@ -8,7 +8,7 @@ chip = "stm32g0b1kb"
 
 [host]
 vial_enabled = true
-unlock_keys = [[0, 0], [0, 1]]
+unlock_keys = [[4, 0], [0, 13]]
 
 [split]
 connection = "serial"
@@ -23,7 +23,7 @@ serial = [{ instance = "USART2", tx_pin = "PA2", rx_pin = "PA3" }]
 [split.central.matrix]
 row_pins = ["PA7", "PA6", "PA5", "PA4", "PA1"]
 col_pins = ["PB0", "PB1", "PB15", "PA8", "PA13", "PD3", "PD2"]
-bootmagic = [0, 0]
+bootmagic = [4, 0]
 
 [split.central.display]
 driver = "ssd1306"
@@ -48,7 +48,7 @@ serial = [{ instance = "USART1", tx_pin = "PB6", rx_pin = "PB7" }]
 [split.peripheral.matrix]
 row_pins = ["PB0", "PA7", "PA6", "PA4", "PA1"]
 col_pins = ["PB1", "PB15", "PA8", "PA13", "PD0", "PD1", "PB8"]
-bootmagic = [0, 0]
+bootmagic = [0, 13]
 
 [layout]
 rows = 5
