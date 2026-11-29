@@ -64,7 +64,7 @@ layers = 4
 [[keymap.layer]] # layer 0
 keys = """
 esc  grv  1    2    3    4    5    6      7    8    9    0    -    =    bspc
-tab       q    w    f    p    b    home   end  j    l    u    y    ;    \    mute
+tab       q    w    f    p    b    home   end  j    l    u    y    ;    bsls mute
 caps      a    r    s    t    g    [      ]    m    n    e    i    o    '
 lsft      z    x    c    d    v    no     no   k    h    ,    .    /    up
 lctl   lwin    lalt     spc        bspc   del  ent           ralt  left down right
