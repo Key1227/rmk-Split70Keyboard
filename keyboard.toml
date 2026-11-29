@@ -10,6 +10,9 @@ chip = "stm32g0b1kb"
 vial_enabled = true
 unlock_keys = [[4, 0], [0, 13]]
 
+[rmk]
+num_split_peripherals = 1
+
 [split]
 connection = "serial"
 
@@ -18,7 +21,7 @@ rows = 5
 cols = 7
 row_offset = 0
 col_offset = 0
-serial = [{ instance = "USART2", tx_pin = "PA2", rx_pin = "PA3" }]
+# serial = [{ instance = "USART2", tx_pin = "PA2", rx_pin = "PA3" }]
 
 [split.central.matrix]
 row_pins = ["PA7", "PA6", "PA5", "PA4", "PA1"]
@@ -43,7 +46,7 @@ rows = 5
 cols = 7
 row_offset = 0
 col_offset = 7
-serial = [{ instance = "USART1", tx_pin = "PB6", rx_pin = "PB7" }]
+# serial = [{ instance = "USART1", tx_pin = "PB6", rx_pin = "PB7" }]
 
 [split.peripheral.matrix]
 row_pins = ["PB0", "PA7", "PA6", "PA4", "PA1"]
