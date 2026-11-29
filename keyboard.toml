@@ -1,11 +1,11 @@
 # Documentation: https://rmk.rs/docs/configuration/
 [keyboard]
-name = "RMK Keyboard"
-product_name = "RMK Keyboard"
+name = "Split70"
+product_name = "Split70"
 vendor_id = 0x4c4b
 product_id = 0x4643
-manufacturer = "RMK"
-chip = "rp2040"
+manufacturer = "key1227"
+chip = "stm32g0b1kb"
 
 [matrix]
 # Row and col pins are mandatory
